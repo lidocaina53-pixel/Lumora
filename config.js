@@ -98,7 +98,11 @@ const LUMORA_CONFIG = {
     text: "Conoce los escenarios navideños disponibles en nuestro estudio.",
     items: [
       { name: "Escenario 1", description: "Descripción del escenario (pendiente).", src: "", alt: "" },
-      { name: "Escenario 2", description: "Descripción del escenario (pendiente).", src: "", alt: "" }
+    photos: [
+  { src: "assets/img/escenarios/escenario-01.jpg", alt: "Escenario navideño del estudio LUMORA" },
+  { src: "assets/img/escenarios/escenario-02.jpg", alt: "Detalle del escenario navideño LUMORA" },
+  { src: "assets/img/escenarios/escenario-03.jpg", alt: "Sesión en el escenario navideño LUMORA" }
+]
     ]
   },
 

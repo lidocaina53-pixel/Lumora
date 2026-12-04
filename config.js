@@ -93,18 +93,36 @@ const LUMORA_CONFIG = {
      Agrega o elimina escenarios copiando un bloque { ... },
      ------------------------------------------------------------------------ */
   sets: {
+    
+  /* ------------------------------------------------------------------------
+     SECCIÓN 3 · ESCENARIOS NAVIDEÑOS
+     ------------------------------------------------------------------------ */
+  sets: {
     eyebrow: "Escenarios",
     title: "Un escenario para vivir la magia de la Navidad.",
-    text: "Conoce los escenarios navideños disponibles en nuestro estudio.",
+    text: "Conoce nuestro escenario navideño disponible en el estudio.",
     items: [
-      { name: "Escenario 1", description: "Descripción del escenario (pendiente).", src: "", alt: "" },
-    photos: [
-  { src: "assets/img/escenarios/escenario-01.jpg", alt: "Escenario navideño del estudio LUMORA" },
-  { src: "assets/img/escenarios/escenario-02.jpg", alt: "Detalle del escenario navideño LUMORA" },
-  { src: "assets/img/escenarios/escenario-03.jpg", alt: "Sesión en el escenario navideño LUMORA" }
-]
+      {
+        name: "Escenario navideño",
+        description: "Un espacio diseñado para crear recuerdos especiales esta Navidad.",
+        photos: [
+          {
+            src: "assets/img/escenarios/escenario-01.jpg",
+            alt: "Escenario navideño del estudio LUMORA"
+          },
+          {
+            src: "assets/img/escenarios/escenario-02.jpg",
+            alt: "Detalle del escenario navideño LUMORA"
+          },
+          {
+            src: "assets/img/escenarios/escenario-03.jpg",
+            alt: "Sesión en el escenario navideño LUMORA"
+          }
+        ]
+      }
     ]
   },
+
 
   /* ------------------------------------------------------------------------
      SECCIÓN 4 · PAQUETES Y PRECIOS

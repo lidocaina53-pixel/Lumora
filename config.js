@@ -89,40 +89,29 @@ const LUMORA_CONFIG = {
   },
 
   /* ------------------------------------------------------------------------
-     SECCIÓN 3 · ESCENARIOS NAVIDEÑOS
-     Agrega o elimina escenarios copiando un bloque { ... },
+     SECCIÓN 3 · ESCENARIO NAVIDEÑO
+     Cada escenario muestra 3 fotografías:
+       - La 1ª es la principal (grande, idealmente vertical).
+       - La 2ª y la 3ª son secundarias (detalles, ángulos o familias en el escenario).
+     Guarda las fotos en assets/img/escenarios/ y escribe su ruta en "src".
+     Si algún día tienes otro escenario, copia el bloque { name: ... } completo.
      ------------------------------------------------------------------------ */
   sets: {
-    
-  /* ------------------------------------------------------------------------
-     SECCIÓN 3 · ESCENARIOS NAVIDEÑOS
-     ------------------------------------------------------------------------ */
-  sets: {
-    eyebrow: "Escenarios",
+    eyebrow: "Escenario",
     title: "Un escenario para vivir la magia de la Navidad.",
-    text: "Conoce nuestro escenario navideño disponible en el estudio.",
+    text: "Conoce el escenario navideño que preparamos en nuestro estudio.",
     items: [
       {
         name: "Escenario navideño",
-        description: "Un espacio diseñado para crear recuerdos especiales esta Navidad.",
+        description: "Descripción del escenario (pendiente).",
         photos: [
-          {
-            src: "assets/img/escenarios/escenario-01.jpg",
-            alt: "Escenario navideño del estudio LUMORA"
-          },
-          {
-            src: "assets/img/escenarios/escenario-02.jpg",
-            alt: "Detalle del escenario navideño LUMORA"
-          },
-          {
-            src: "assets/img/escenarios/escenario-03.jpg",
-            alt: "Sesión en el escenario navideño LUMORA"
-          }
+          { src: "", alt: "Escenario navideño del estudio LUMORA" },   // Foto principal
+          { src: "", alt: "Detalle del escenario navideño LUMORA" },   // Foto 2
+          { src: "", alt: "Sesión en el escenario navideño LUMORA" }   // Foto 3
         ]
       }
     ]
   },
-
 
   /* ------------------------------------------------------------------------
      SECCIÓN 4 · PAQUETES Y PRECIOS
